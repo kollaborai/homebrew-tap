@@ -6,8 +6,8 @@ class Kollab < Formula
 
   desc "Terminal AI workspace with hooks, plugins, providers, and agents"
   homepage "https://github.com/kollaborai/kollab"
-  url "https://files.pythonhosted.org/packages/ae/fd/6b5a5cacd5fe4bb0e3563916c0a65019e980a933158db756e6543b8c8fe5/kollab-0.21.1-py3-none-any.whl"
-  sha256 "e2eb77c80b29a518e808e353a8d29afdf188e994d0f4af36a8a811fbc6c687b8"
+  url "https://files.pythonhosted.org/packages/ba/1a/00be154df8ab6f49c439a4d9ae7a9b46be0850aa84a6201ea38eb1e66d54/kollab-0.22.0-py3-none-any.whl"
+  sha256 "27e1521cda6143384900dd3d75ce2397da33f90e9ffa0cc135759a1f50cf4a1c"
   license "MIT"
 
   depends_on arch: :arm64
@@ -38,8 +38,8 @@ class Kollab < Formula
   end
 
   resource "annotated-doc" do
-    url "https://files.pythonhosted.org/packages/3e/30/e900b21425a860e195f32e37657aa1f7c7f2b1bfb26f03ca209b90933c06/annotated_doc-0.0.5-py3-none-any.whl"
-    sha256 "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101"
+    url "https://files.pythonhosted.org/packages/cd/f5/3dd85d583e55be76cd02b1fc9bbec771b12d63124b01661d9535ccf8721f/annotated_doc-0.0.6-py3-none-any.whl"
+    sha256 "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53"
   end
 
   resource "annotated-types" do
@@ -88,8 +88,8 @@ class Kollab < Formula
   end
 
   resource "fastapi" do
-    url "https://files.pythonhosted.org/packages/d6/fb/0dc0f819163bc6b7f9e6802d7d0b1ac180fbbe4e75dbd10655c6a4d77796/fastapi-0.162.2-py3-none-any.whl"
-    sha256 "d0584f9662317e01140df94c64f4bed1d8b059fe35496e30c9c92f70e6e5ff15"
+    url "https://files.pythonhosted.org/packages/de/b0/2d68e967b2fc6012ef1e7e91253c8222a2a895a45dee3677562deb93987e/fastapi-0.163.0-py3-none-any.whl"
+    sha256 "7572550ab4935e3ff373dc0191aea410d6c48127cc5477bc290b992fe539e345"
   end
 
   resource "frozenlist" do
@@ -178,48 +178,48 @@ class Kollab < Formula
   end
 
   resource "kollabor-agent" do
-    url "https://files.pythonhosted.org/packages/dd/77/0753754f1b05f238a380b3a2fefbc145104cb51124d708a56ddec343b014/kollabor_agent-0.21.1-py3-none-any.whl"
-    sha256 "8dac39ca613e1e43729b36c42a530764086c04910f3ced56441092f458c98a81"
+    url "https://files.pythonhosted.org/packages/68/c3/2b1283e09de32a1ef66657e78460fe7038e327e01c2583011e0594e2e613/kollabor_agent-0.22.0-py3-none-any.whl"
+    sha256 "a478f040595f57696ac141e95f500bfe0622e48b0c1b87ef2e8f168854602892"
   end
 
   resource "kollabor-ai" do
-    url "https://files.pythonhosted.org/packages/f8/c4/9c1aedc4d64f417d7ec8c1befdf13965f910342571d926c4ae0b4f3aed5c/kollabor_ai-0.21.1-py3-none-any.whl"
-    sha256 "3b4021965fdc930b6d211e10cd21aaddc6ec3a1f13acadc1b3d90c30d06461e1"
+    url "https://files.pythonhosted.org/packages/b5/8a/7cb054114f63c2cb5cde0e3b8f5836871adcf8b0fca021f8b97acf7fcbc0/kollabor_ai-0.22.0-py3-none-any.whl"
+    sha256 "70d7fc3fdcd8090c693b9cbd96e8fa91fdd5cfc3ec9984ccf1bb5c614e1cbc5f"
   end
 
   resource "kollabor-config" do
-    url "https://files.pythonhosted.org/packages/ff/9c/f3862045d2ba42061fc778fe426580e967ebb140c2749558a8a5244cc706/kollabor_config-0.21.1-py3-none-any.whl"
-    sha256 "da4e5250db32bd74fa615b52ec44e59ebe81ac94449396916e95f09cb71cfb9a"
+    url "https://files.pythonhosted.org/packages/26/21/82235eea989dea641aaa5526519c901c77809e66cb8024635abcd31fa372/kollabor_config-0.22.0-py3-none-any.whl"
+    sha256 "df77b533ef2359eb82a5d7a45d364c6962fe1a51f8286e59f9ac673f3b9aea41"
   end
 
   resource "kollabor-engine" do
-    url "https://files.pythonhosted.org/packages/11/61/c88b758bf62aabe2de1c709dbe4adff36bc579097d4a6c2c659e82b48683/kollabor_engine-0.21.1-py3-none-any.whl"
-    sha256 "6cc38c83392278c9246fc87be4ea436276c71dbee31b5802ea3ba4a9aa091031"
+    url "https://files.pythonhosted.org/packages/93/c9/4805635eb2d8f1546fd2ecf616e94b623d5a0666c1224dd1c6fcaef15556/kollabor_engine-0.22.0-py3-none-any.whl"
+    sha256 "ec2ffdcd1faf4d99456e759f70b18b430743816910aabfd30e290a43ad4544d6"
   end
 
   resource "kollabor-events" do
-    url "https://files.pythonhosted.org/packages/3f/a8/f6300d5a19634356e264ca5c7ee0d766b4f59f56de8061dbd195ffce1538/kollabor_events-0.21.1-py3-none-any.whl"
-    sha256 "b19f76673032d679daecc4e5ae20ba78fcc4dcd1fbf01d0474c57447131b13e3"
+    url "https://files.pythonhosted.org/packages/a3/61/17dee48e14f19b3ac768193515ab70029e7a9115c85b76b65141eb063eea/kollabor_events-0.22.0-py3-none-any.whl"
+    sha256 "f63a110b945e3ddf1c421b4e3e6020f24ddeb1c7bf8cde68b6a736c53a0a32d6"
   end
 
   resource "kollabor-plugins" do
-    url "https://files.pythonhosted.org/packages/65/97/861d97752e7f0faa8305bedf6adc3f640437cc8d9014aa668db95040c39b/kollabor_plugins-0.21.1-py3-none-any.whl"
-    sha256 "2bb87b097e5cf51c78c60f2af2964993531b5e93f18cc00583e23c7e20bbde34"
+    url "https://files.pythonhosted.org/packages/a1/fe/aa32dca86dac6d6281fb3a4873744d03b4fb44d1d84193f94fae627a723d/kollabor_plugins-0.22.0-py3-none-any.whl"
+    sha256 "f3bce05ad54d9db2400b46cacfde3c984c837526c015ca7b6ba2f5b409935c0e"
   end
 
   resource "kollabor-rpc" do
-    url "https://files.pythonhosted.org/packages/1d/b8/98bd976973736872ab63a0058814f34fd4b8ee3200e73e529a835b97ad88/kollabor_rpc-0.21.1-py3-none-any.whl"
-    sha256 "e792f0a042a64b8e6b475af7584cf4f322c49f6c6bbd6fbd32d9092f82381f4b"
+    url "https://files.pythonhosted.org/packages/4d/ff/c3ab0a6f01ad65be6d48e7ce5a8968f717fdeaade297419afe68591f8133/kollabor_rpc-0.22.0-py3-none-any.whl"
+    sha256 "892243a1194d985d51d158befd75bdee320454db93b1f2f03443d8a51501c66f"
   end
 
   resource "kollabor-tui" do
-    url "https://files.pythonhosted.org/packages/40/ea/3ff39764da34118a41cad4df827809802fa1eda0ef2bc212a6b5b4ebf084/kollabor_tui-0.21.1-py3-none-any.whl"
-    sha256 "32503ba11995eb1520c22b2fcf96b7bd9a3366b44407b19bcbd7923bc45d924b"
+    url "https://files.pythonhosted.org/packages/66/99/8ebd53c9b5b25e1cff7f00f3b039a8a2fd6fa6aa0bd787ead274bcf25dbb/kollabor_tui-0.22.0-py3-none-any.whl"
+    sha256 "34635e03812f3ddb18234babf8107f3a650a151b7a7731667c829b1b8f102dea"
   end
 
   resource "kollabor-webui" do
-    url "https://files.pythonhosted.org/packages/68/34/68a4c9c1e23a4b24ce1be013c88c6c927b6e82f76bbda7ef27e8633e2003/kollabor_webui-0.21.1-py3-none-any.whl"
-    sha256 "6e286cc21645fb0782e54217f9d2b681cc61456fe21f5011afea7b0e5638e0ac"
+    url "https://files.pythonhosted.org/packages/74/3e/8395fdde2634a684633ebc3b783e88b2ab03e8b84faf5bdaa2ccf293133c/kollabor_webui-0.22.0-py3-none-any.whl"
+    sha256 "12b3e6f339ce7d0b4dc2a24975fb9a7dd1ca57bbe3422d16d8546b2a90c3167e"
   end
 
   resource "mcp" do
@@ -238,8 +238,8 @@ class Kollab < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/f4/63/454e6faad68ac903e7669932db8d0a91c95dfca829ec9476e52045b17684/openai-3.46.0-py3-none-any.whl"
-    sha256 "7b650117e9bf539029bf880c2eff94a26f281394f6572284efa5d068d4b1c98e"
+    url "https://files.pythonhosted.org/packages/52/f9/d3d9ef409ee4e90de64c9b12f15879f56fc845c2eb9cfe6f314b402de7f1/openai-3.51.0-py3-none-any.whl"
+    sha256 "802b7e8c6ff8cf4d59a2a163126c10ce472adf0409ac41fdaadd47c9b4ed091a"
   end
 
   resource "opentelemetry-api" do
@@ -278,8 +278,8 @@ class Kollab < Formula
   end
 
   resource "pydantic-settings" do
-    url "https://files.pythonhosted.org/packages/39/88/4131c51ff87b7cd7f82a1194d0c0a2b7ca68c72d9da04c3b7e69ab91a79f/pydantic_settings-2.16.2-py3-none-any.whl"
-    sha256 "8d523e5c129b097686bde019bd6109bff53f4c8c3f63f1ddf9933ffa42e5ab4f"
+    url "https://files.pythonhosted.org/packages/4c/26/3e68379ca313b6aa58e11fbd8b28d5c6f1b9f4428d70222ba021a76797ec/pydantic_settings-2.16.3-py3-none-any.whl"
+    sha256 "d1db16a2d34006323a1b42c0640898da58adfbad7ec30baaa9e2b18aafc08999"
   end
 
   resource "pyjwt" do
